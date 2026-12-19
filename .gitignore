@@ -1,0 +1,14 @@
+# 编译产物
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.out
+
+# IDE / 工具
+.vs/
+*.user
+*.suo
