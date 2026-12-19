@@ -12,3 +12,6 @@
 .vs/
 *.user
 *.suo
+
+# VS Code（机器特定配置，含本机绝对路径）
+.vscode/c_cpp_properties.json
